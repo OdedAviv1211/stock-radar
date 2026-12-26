@@ -1,15 +1,15 @@
 {
  "weights": {
-  "trend": 0.1659,
-  "rs": 0.218,
+  "trend": 0.2,
+  "rs": 0.2,
   "fund": 0.16,
-  "group": 0.1752,
-  "analog": 0.0933,
-  "setup": 0.128,
-  "accum": 0.0595
+  "group": 0.12,
+  "analog": 0.12,
+  "setup": 0.12,
+  "accum": 0.08
  },
- "adopted": true,
- "date": "2026-12-19",
- "test_excess_base": -0.00689,
- "test_excess_blend": -0.00545
+ "adopted": false,
+ "date": "2026-12-26",
+ "test_excess_base": 0.02325,
+ "test_excess_blend": 0.00235
 }
